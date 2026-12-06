@@ -2,10 +2,10 @@
 
 **Interaktives Terminal-Menü zum Auflisten und Verbinden mit laufenden GNU-screen-Sitzungen.**
 
-![Bash](https://img.shields.io/badge/Bash-4%2B-7A2332?style=flat-square)
-![Linux](https://img.shields.io/badge/System-Linux-26272B?style=flat-square)
-![dialog](https://img.shields.io/badge/Oberfläche-dialog-26272B?style=flat-square)
-![Lizenz](https://img.shields.io/badge/Lizenz-MIT-26272B?style=flat-square)
+![Bash](https://img.shields.io/badge/Bash-4%2B-2D333B?style=flat-square)
+![Linux](https://img.shields.io/badge/System-Linux-161B22?style=flat-square)
+![dialog](https://img.shields.io/badge/Oberfläche-dialog-161B22?style=flat-square)
+![Lizenz](https://img.shields.io/badge/Lizenz-MIT-161B22?style=flat-square)
 
 ## Nutzen
 
