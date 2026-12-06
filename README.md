@@ -1,45 +1,48 @@
-<div align="center">
-
 # Screen Session Picker
 
-**An interactive terminal menu to list and attach to your GNU screen sessions.**
+**Interaktives Terminal-Menü zum Auflisten und Verbinden mit laufenden GNU-screen-Sitzungen.**
 
-![Bash](https://img.shields.io/badge/Bash-4%2B-4EAA25?logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-only-FCC624?logo=linux&logoColor=black)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Bash](https://img.shields.io/badge/Bash-4%2B-7A2332?style=flat-square)
+![Linux](https://img.shields.io/badge/System-Linux-26272B?style=flat-square)
+![dialog](https://img.shields.io/badge/Oberfläche-dialog-26272B?style=flat-square)
+![Lizenz](https://img.shields.io/badge/Lizenz-MIT-26272B?style=flat-square)
 
-</div>
+## Nutzen
 
-No more `screen -ls` and copying PIDs: run `screens`, pick a session with the arrow keys and you're attached. Detach (`Ctrl+A`, `D`) and you're right back in the menu.
+Kein `screen -ls` und kein Abtippen von Prozess-IDs mehr: `screens` starten, Sitzung mit den Pfeiltasten auswählen und direkt verbinden. Nach dem Trennen (`Strg+A`, `D`) erscheint wieder das Menü.
 
-## ✨ Features
+## Funktionen
 
-- Lists all running screen sessions, sorted by PID
-- Arrow-key navigation via `dialog`
-- Returns to the menu after detaching
-- Waits gracefully when no sessions are running
-- Optional custom `dialogrc` color theme
+- Listet alle laufenden screen-Sitzungen, sortiert nach Prozess-ID
+- Navigation mit den Pfeiltasten über `dialog`
+- Rückkehr ins Menü nach dem Trennen einer Sitzung
+- Wartet sauber, wenn keine Sitzung läuft
+- Optionales Farbschema über eine eigene `dialogrc`
 
-## 📦 Installation
+## Installation
 
 ```bash
 sudo apt install screen dialog
 sudo cp bin/screens /usr/local/bin/screens
 sudo chmod +x /usr/local/bin/screens
-# optional theme
+# optionales Farbschema
 sudo cp etc/dialogrc /etc/dialogrc
 ```
 
-## 🚀 Usage
+## Verwendung
 
 ```bash
 screens
 ```
 
-Press `Ctrl+C` to quit.
+Beenden mit `Strg+C`.
 
-> ℹ️ The script reads sessions from `/var/run/screen/S-root/`, so it's meant to run as **root**. Change the path in `bin/screens` for other users.
+> **Hinweis:** Das Skript liest die Sitzungen aus `/var/run/screen/S-root/` und ist daher für den Betrieb als **root** gedacht. Für andere Benutzer den Pfad in `bin/screens` anpassen.
 
-## 📄 License
+## Lizenz
 
-Released under the [MIT License](LICENSE).
+Veröffentlicht unter der [MIT-Lizenz](LICENSE).
+
+---
+
+<sub>Entwickelt von Hamza ([gh-hamza](https://github.com/gh-hamza))</sub>
